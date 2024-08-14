@@ -1,19 +1,8 @@
-Welcome to the Codex-Automessage wiki!
-
 # 🏠 Home
 
 Welcome to the **CustomCodex-Vespa** Wiki!
 
 CustomCodex-Vespa is a comprehensive rental system for Vespas in the game. This project offers a robust solution for managing vehicle rentals, including pricing, durations, and insurance options.
-
-- [Project Overview](./Project-Overview)
-- [Roadmap](./Roadmap)
-- [Installation](./Installation)
-- [Usage](./Usage)
-- [Contributing](./Contributing)
-- [Documentation](./Documentation)
-- [Community](./Community)
-- [License](./License)
 
 # 📜 Project Overview
 
