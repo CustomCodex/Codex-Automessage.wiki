@@ -116,10 +116,6 @@ CustomCodex-Vespa is built with a modular architecture, separating configuration
 
 For support, please visit our [forum](https://vag.gg/threads/free-esx-codex-vespa-rental-script-v-01.27290/) or join our [Discord](https://discord.gg/AWR2PjPQe8) for discussions and assistance.
 
-## Acknowledgements
-
-- **Contributor 1**: For major contributions.
-- **Library**: For providing essential tools and libraries.
 
 # 📄 License
 
